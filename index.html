@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Natal Animado – +200 Moldes de Figurinhas de Natal</title>
+  <meta name="description" content="+200 modelos editáveis no Canva para criar figurinhas de Natal com o rosto de quem você quiser." />
+  <script>
+(function(){
+  var K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','src','sck','fbclid','gclid','ttclid'];
+  var S='nexofy_utm',TTL=2592000000;
+  function save(o){
+    try{localStorage.setItem(S,JSON.stringify({t:Date.now(),v:o}))}catch(e){}
+    try{document.cookie=S+'='+encodeURIComponent(JSON.stringify(o))+';path=/;max-age=2592000;SameSite=Lax'}catch(e){}
+  }
+  function read(){
+    try{var r=JSON.parse(localStorage.getItem(S)||'null');if(r&&r.v&&Date.now()-r.t<TTL)return r.v}catch(e){}
+    var m=document.cookie.match('(?:^|; )'+S+'=([^;]*)');
+    if(m){try{return JSON.parse(decodeURIComponent(m[1]))}catch(e){}}
+    return {};
+  }
+  function fromUrl(){
+    var q=new URLSearchParams(location.search),o={};
+    K.forEach(function(k){var v=q.get(k);if(v)o[k]=v});
+    return o;
+  }
+  var incoming=fromUrl();
+  var data=Object.keys(incoming).length?incoming:read();
+  if(Object.keys(incoming).length)save(incoming);
+  window.nexofyUtm=data;
+  if(!Object.keys(data).length)return;
+  function link(a){
+    var h=a.getAttribute('href');
+    if(!h||/^(#|mailto:|tel:|javascript:)/i.test(h))return;
+    var u;try{u=new URL(h,location.href)}catch(e){return}
+    if(u.protocol!=='http:'&&u.protocol!=='https:')return;
+    var changed=false;
+    K.forEach(function(k){if(data[k]&&!u.searchParams.get(k)){u.searchParams.set(k,data[k]);changed=true}});
+    if(changed)a.setAttribute('href',u.toString());
+  }
+  function form(f){
+    if(f.getAttribute('data-nexofy'))return;
+    f.setAttribute('data-nexofy','1');
+    K.forEach(function(k){
+      if(!data[k]||f.querySelector('[name="'+k+'"]'))return;
+      var i=document.createElement('input');i.type='hidden';i.name=k;i.value=data[k];f.appendChild(i);
+    });
+  }
+  function apply(){
+    var a=document.getElementsByTagName('a');for(var i=0;i<a.length;i++)link(a[i]);
+    var f=document.getElementsByTagName('form');for(var j=0;j<f.length;j++)form(f[j]);
+  }
+  apply();
+  document.addEventListener('DOMContentLoaded',apply);
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    while(t&&t.tagName!=='A')t=t.parentElement;
+    if(t)link(t);
+  },true);
+  if(window.MutationObserver)new MutationObserver(apply).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
+  <!-- Meta Pixel · NexoFy -->
+  <script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '3486809008159107');
+</script>
+  <script src="https://appnexofy.com.br/nexofy.js"
+          data-public-key="cmu4ga7xz002njx048er5hwrc"
+          data-auto-page-view="true"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3486809008159107&ev=PageView&noscript=1"/></noscript>
+  <div class="deco" aria-hidden="true"><span>🎄</span><span>🎅</span><span>❄️</span><span>⛄</span><span>🎁</span><span>⭐</span></div>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar__in">
+      <span>🔥ÚLTIMOS MINUTOS POR 75% OFF</span>
+      <span class="timer" data-timer>00:00</span>
+      <span>🎄</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="rating">
+        <div class="avatars">
+          <img src="/cliente1.webp" alt="" /><img src="/cliente2.webp" alt="" /><img src="/cliente3.webp" alt="" />
+        </div>
+        <div class="rating__txt">
+          <span class="stars">★★★★★</span>
+          <small>+2231 avaliações</small>
+        </div>
+      </div>
+
+      <h1 class="hero__title">Você Só Coloca a <b>FOTO</b> e Pronto: <em>+200<br class="dbr"> Moldes</em> Para Criar Figurinhas de Natal! 🎄</h1>
+
+      <div class="carousel" id="carousel">
+        <div class="carousel__track">
+          <img src="/natal-hero1-v2.webp" alt="Natal Animado – moldes editáveis" />
+          <img src="/natal-hero3.webp" alt="+10 brincadeiras interativas" />
+          <img src="/natal-hero4.webp" alt="Guia Anti-Caos" />
+          <img src="/natal-hero5.webp" alt="Playlist de música" />
+          <img src="/natal-hero6-v2.webp" alt="Bingo de Natal" />
+          <img src="/natal-hero7.webp" alt="E muito mais" />
+        </div>
+        <div class="carousel__dots"></div>
+      </div>
+      <p class="hero__swipe">Arraste para o lado e veja como funciona.</p>
+
+      <a class="btn btn--green" href="#oferta">🎄 QUERO ACESSAR OS 200 MODELOS</a>
+
+      <p class="hero__sub">Coloque o rosto dos filhos, marido, amigos, familiares ou até dos colegas de trabalho em Papais Noéis, duendes, renas, bonecos de neve e muito mais!</p>
+      <p class="hero__sub hero__sub--b">É só escolher o personagem, colocar o rosto, baixar e imprimir!</p>
+    </div>
+  </section>
+
+  <!-- DORES -->
+  <section class="pain">
+    <div class="wrap">
+      <h2 class="h2 h2--dark">Se você está aqui, provavelmente já percebeu que:</h2>
+      <ul class="cards2">
+        <li><span class="ico ico--red">✕</span>Todo ano, o Natal acaba sendo sempre a mesma coisa.</li>
+        <li><span class="ico ico--red">✕</span>Você quer fazer algo diferente, mas não tem ideias criativas.</li>
+        <li><span class="ico ico--red">✕</span>As crianças adoram Natal, mas nem sempre encontram algo divertido para fazer.</li>
+        <li><span class="ico ico--red">✕</span>Você gostaria de surpreender sua família ou seus amigos com algo personalizado.</li>
+        <li><span class="ico ico--red">✕</span>As decorações prontas são sempre iguais e não têm a cara de ninguém.</li>
+        <li><span class="ico ico--red">✕</span>E quando encontra alguma ideia legal na internet, parece difícil, cara ou trabalhosa.</li>
+      </ul>
+
+      <div class="worst">
+        <div class="worst__a">
+          <h3>E o pior de tudo...</h3>
+          <p>Você até queria preparar algo lindo, criativo, engraçado e cheio de surpresas...</p>
+          <p><b>Mas:</b></p>
+          <ul class="xlist">
+            <li><span>✕</span>Não sabe criar essas figurinhas do zero.</li>
+            <li><span>✕</span>Não tem habilidade com programas de edição.</li>
+            <li><span>✕</span>Não quer perder horas procurando imagens.</li>
+            <li><span>✕</span>E não tem tempo para preparar algo complicado.</li>
+          </ul>
+        </div>
+        <div class="worst__b">
+          <h3>E ainda tem aquela preocupação...</h3>
+          <p><b>O orçamento está apertado.</b></p>
+          <p>Você queria surpreender todo mundo neste Natal, mas não quer gastar uma fortuna com decoração ou lembrancinhas.</p>
+        </div>
+      </div>
+
+      <div class="banner">Só que existe uma maneira <b>MUITO mais fácil</b> de deixar tudo personalizado!</div>
+      <a class="btn btn--green" href="#oferta">🎄 QUERO ESSA SOLUÇÃO FÁCIL</a>
+    </div>
+  </section>
+
+  <!-- SEGREDO -->
+  <section class="secret">
+    <div class="wrap">
+      <h2 class="h2 h2--light">Aqui está o <b>SEGREDO</b> para transformar <b>QUALQUER PESSOA</b> em um personagem de <b>NATAL!</b></h2>
+    </div>
+  </section>
+
+  <section class="what">
+    <div class="wrap">
+      <div class="what__top">
+        <div class="what__txt">
+          <h2 class="h2 h2--left">O QUE É O KIT NATAL ANIMADO?</h2>
+          <p>Um <b>PACK COMPLETO</b> com <b>+200 modelos de personagens de Natal EDITÁVEIS NO CANVA</b>, pensado para mães, famílias, professores e pessoas que querem criar figurinhas personalizadas, divertidas e inesquecíveis, sem precisar saber nada de edição.</p>
+          <p>Imagine colocar o rosto do seu filho em um duendinho, do seu marido em um Papai Noel, da sua amiga em uma Mamãe Noel ou até do seu chefe em um boneco de neve engraçado!</p>
+          <p>Você escolhe quem quiser, coloca a foto no personagem, personaliza e imprime.</p>
+          <p>E o melhor: você mesma consegue fazer tudo pelo Canva, de um jeito simples e rápido!</p>
+        </div>
+        <img class="what__img" src="/natal-oquee-v2.webp" alt="Figurinhas de Natal personalizadas" />
+      </div>
+
+      <div class="duo">
+        <div class="box box--white">
+          <h3>Ele foi feito para você que quer acabar com esses problemas:</h3>
+          <ul class="xlist xlist--sm">
+            <li><span>✕</span>Natal sempre igual.</li>
+            <li><span>✕</span>Falta de criatividade.</li>
+            <li><span>✕</span>Decorações sem personalidade.</li>
+            <li><span>✕</span>Crianças sem atividades diferentes.</li>
+            <li><span>✕</span>Falta de tempo.</li>
+            <li><span>✕</span>Dificuldade com edição.</li>
+            <li><span>✕</span>Lembrancinhas caras.</li>
+            <li><span>✕</span>Falta de ideias para surpreender.</li>
+          </ul>
+        </div>
+        <div class="box box--green">
+          <h3>E transformar o seu Natal em um momento cheio de:</h3>
+          <ul class="elist">
+            <li>🎄 Risadas</li>
+            <li>🎅 Surpresas divertidas</li>
+            <li>🧑‍🎄 Criatividade</li>
+            <li>🧡 Momentos especiais com os filhos</li>
+            <li>⛄ Lembranças personalizadas</li>
+            <li>📸 Fotos inesquecíveis</li>
+            <li>🍬 Diversão com amigos e familiares</li>
+            <li>✨ Recordações que todo mundo vai querer guardar!</li>
+          </ul>
+        </div>
+      </div>
+
+      <a class="btn btn--green" href="#oferta">🎄 QUERO O KIT NATAL ANIMADO</a>
+    </div>
+  </section>
+
+  <!-- O QUE TEM DENTRO -->
+  <section class="inside">
+    <div class="wrap">
+      <h2 class="h2 h2--light">O que você terá acesso dentro do Kit?</h2>
+
+      <div class="dark-card">
+        <h3>🎅 +200 Modelos Editáveis de Natal</h3>
+        <p>Uma coleção com mais de 200 modelos de personagens para você personalizar com o rosto de <b>QUEM QUISER!</b></p>
+        <p class="small">Você vai encontrar personagens como:</p>
+        <div class="inside__grid">
+          <ul class="dots">
+            <li>Duendinhos fofos e engraçados.</li>
+            <li>Papais e Mamães Noéis.</li>
+            <li>Renas de nariz brilhante.</li>
+            <li>Bonecos de neve.</li>
+            <li>Anjinhos e estrelas.</li>
+            <li>Pinheirinhos decorados.</li>
+            <li>Quebra-nozes.</li>
+            <li>Presentes e meias de Natal.</li>
+            <li>E muitos outros personagens temáticos!</li>
+          </ul>
+          <img src="/natal-modelos.webp" alt="Modelos de personagens" />
+        </div>
+        <p class="small">Tudo em modelos prontos para editar pelo Canva!</p>
+      </div>
+
+      <div class="dark-card">
+        <h3>🎨 Personalização pelo Canva</h3>
+        <p>Você <b>NÃO</b> precisa saber editar!</p>
+        <p>Os modelos já vêm preparados para você personalizar. Basta escolher seu personagem favorito, adicionar a foto desejada e ajustar o rosto.</p>
+        <p class="small">Você pode transformar:</p>
+        <ul class="dots dots--2">
+          <li>Seus filhos.</li>
+          <li>Seu marido ou esposa.</li>
+          <li>Seus pais e avós.</li>
+          <li>Seus amigos.</li>
+          <li>Seus colegas de trabalho.</li>
+          <li>Seus alunos.</li>
+          <li class="full">E até aquela pessoa que nunca entra no clima das brincadeiras!</li>
+        </ul>
+        <p class="small">A diversão começa antes mesmo de imprimir!</p>
+      </div>
+
+      <div class="inside__duo">
+        <div class="dark-card">
+          <h3>🖨️ Figurinhas Prontas para Imprimir</h3>
+          <p>Depois de personalizar, é só baixar e imprimir!</p>
+          <p class="small">Você pode utilizar suas criações para:</p>
+          <ul class="dots">
+            <li>Decorar a ceia e a festa de Natal.</li>
+            <li>Criar lembrancinhas e cartões de Natal personalizados.</li>
+            <li>Montar painéis de Natal com a família.</li>
+            <li>Fazer surpresas para amigos.</li>
+            <li>Enfeitar mesas e ambientes.</li>
+            <li>Criar atividades divertidas na escola.</li>
+            <li>Personalizar espaços no escritório.</li>
+          </ul>
+          <p class="small">Tudo do seu jeito, com as pessoas que você escolher!</p>
+        </div>
+        <div class="dark-card">
+          <h3>🧡 Uma surpresa que faz todo mundo rir!</h3>
+          <p>Imagine a reação da sua família quando descobrir que cada pessoa virou um personagem de Natal!</p>
+          <p>O pai virou um Papai Noel...<br>A avó apareceu como Mamãe Noel...<br>As crianças viraram duendinhos...<br>E até aquele amigo mais sério virou um boneco de neve!</p>
+          <p class="small">É o tipo de brincadeira simples que rende risadas, fotos e histórias para contar depois!</p>
+        </div>
+      </div>
+
+      <a class="btn btn--green" href="#oferta">🎁 QUERO RECEBER TUDO ISSO</a>
+    </div>
+  </section>
+
+  <!-- PASSOS -->
+  <section class="steps">
+    <div class="wrap">
+      <h2 class="h2 h2--dark">NÃO TEM SEGREDO!</h2>
+      <p class="steps__sub">Tudo em <b>3 PASSOS SIMPLES:</b></p>
+      <div class="steps__grid">
+        <div class="step"><i>1</i><h4>PASSO 1 — ESCOLHA</h4><p>Acesse o kit e escolha entre os +200 modelos de Natal.</p></div>
+        <div class="step"><i>2</i><h4>PASSO 2 — PERSONALIZE</h4><p>Abra no Canva e coloque o rosto de quem você quiser no personagem escolhido.</p></div>
+        <div class="step"><i>3</i><h4>PASSO 3 — IMPRIMA E DIVIRTA-SE</h4><p>Baixe sua criação, imprima e surpreenda todo mundo!</p></div>
+      </div>
+      <p class="steps__note">Sem programas complicados. Sem precisar criar nada do zero. Sem gastar horas editando.<br><b>Você pode fazer pelo celular ou computador!</b></p>
+      <a class="btn btn--green" href="#oferta">🎄 QUERO CRIAR MINHAS FIGURINHAS</a>
+    </div>
+  </section>
+
+  <!-- EXEMPLOS + PROVAS -->
+  <section class="examples">
+    <div class="wrap">
+      <h2 class="h2 h2--dark">VEJA O QUE DÁ PARA CRIAR</h2>
+      <p class="examples__sub">Exemplos de como as figurinhas podem ficar depois de personalizadas e impressas.</p>
+      <div class="marquee"><div class="marquee__track"><img src="/natal-ex1-v2.webp" alt="Exemplo 1" /><img src="/natal-ex2-v2.webp" alt="Exemplo 2" /><img src="/natal-oquee-v2.webp" alt="Exemplo 3" /><img src="/natal-ex3-v2.webp" alt="Exemplo 4" /><img src="/natal-kit-completo-v2.webp" alt="Exemplo 5" /><img src="/natal-ex4-v2.webp" alt="Exemplo 6" /><img src="/natal-modelos.webp" alt="Exemplo 7" /><img src="/natal-ex1-v2.webp" alt="" aria-hidden="true" /><img src="/natal-ex2-v2.webp" alt="" aria-hidden="true" /><img src="/natal-oquee-v2.webp" alt="" aria-hidden="true" /><img src="/natal-ex3-v2.webp" alt="" aria-hidden="true" /><img src="/natal-kit-completo-v2.webp" alt="" aria-hidden="true" /><img src="/natal-ex4-v2.webp" alt="" aria-hidden="true" /><img src="/natal-modelos.webp" alt="" aria-hidden="true" /></div></div>
+      <a class="btn btn--green" href="#oferta">🎄 QUERO FAZER AS MINHAS</a>
+
+      <h2 class="h2 h2--dark h2--sm proof-title">VEJA O QUE AS PESSOAS ESTÃO DIZENDO SOBRE O KIT</h2>
+      <div class="marquee marquee--proof"><div class="marquee__track"><img src="/prova-br1.webp" alt="Depoimento 1" /><img src="/prova-br2.webp" alt="Depoimento 2" /><img src="/prova-br3.webp" alt="Depoimento 3" /><img src="/prova-br4.webp" alt="Depoimento 4" /><img src="/prova-br1.webp" alt="" aria-hidden="true" /><img src="/prova-br2.webp" alt="" aria-hidden="true" /><img src="/prova-br3.webp" alt="" aria-hidden="true" /><img src="/prova-br4.webp" alt="" aria-hidden="true" /></div></div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="offer" id="oferta">
+    <div class="wrap">
+      <h2 class="h2 h2--light">Escolha Seu Kit</h2>
+      <div class="timer timer--offer" data-timer>00:00</div>
+
+      <div class="plan plan--main">
+        <p class="plan__lead">🎄 Não fique só nas figurinhas! Leve o Natal COMPLETO!</p>
+        <div class="plan__card">
+          <span class="tag">MAIS VENDIDO</span>
+          <h3>KIT COMPLETO</h3>
+          <img src="/natal-kit-completo-v2.webp" alt="Kit completo" />
+          <ul class="checks">
+            <li><span>✓</span><b>200 moldes de Natal</b> (5x mais que o simples)</li>
+            <li><span>✓</span>Tudo do Kit Simples</li>
+            <li class="bonus">🎁 <b>BÔNUS 1</b> - 100 Artes de Impressão para Decoração de Natal</li>
+            <li class="bonus">🎁 <b>BÔNUS 2</b> - 10 Brincadeiras para Animar a Noite</li>
+            <li class="bonus">🎁 <b>BÔNUS 3</b> - Guia Anti-Caos</li>
+            <li class="bonus">🎁 <b>BÔNUS 4</b> - Bingo de Natal</li>
+            <li class="bonus">🎁 <b>BÔNUS 5</b> - Playlist de Música</li>
+            <li><span>✓</span>Acesso imediato</li>
+          </ul>
+          <div class="price">
+            <s>de R$79,00</s>
+            <span class="off">75% DE DESCONTO</span>
+            <p class="today">SOMENTE HOJE</p>
+            <strong>R$19,90</strong>
+            <small>Você economiza R$59,10.</small>
+          </div>
+          <a class="btn btn--green btn--pulse" data-checkout href="https://pay.cakto.com.br/59q859o_1319523">QUERO O KIT PREMIUM COMPLETO</a>
+        </div>
+      </div>
+
+      <div class="plan plan--simple">
+        <div class="plan__card plan__card--white">
+          <h3>KIT SIMPLES</h3>
+          <p class="plan__desc">Tudo que você precisa para criar figurinhas personalizadas de Natal!</p>
+          <ul class="checks checks--sm">
+            <li><span>✓</span>40 modelos editáveis de Natal</li>
+            <li><span>✓</span>Personagens para personalizar com fotos</li>
+            <li><span>✓</span>Acesso aos modelos pelo Canva</li>
+            <li><span>✓</span>Personalização simples e rápida</li>
+            <li><span>✓</span>Arquivos para baixar e imprimir</li>
+            <li><span>✓</span>Acesso imediato</li>
+          </ul>
+          <div class="price price--sm">
+            <s>De R$47,90</s>
+            <p class="today">Por apenas</p>
+            <strong>R$10,00</strong>
+            <small>Você economiza R$37,90.</small>
+          </div>
+          <a class="btn btn--outline" data-checkout href="https://pay.cakto.com.br/tez3wfa_1319509">QUERO ESTE KIT</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIS DEPOIMENTOS -->
+  <section class="more-proof">
+    <div class="wrap">
+      <h2 class="h2 h2--dark h2--sm">VEJA MAIS DEPOIMENTOS</h2>
+      <div class="marquee marquee--proof"><div class="marquee__track"><img src="/prova-br1.webp" alt="Depoimento 1" /><img src="/prova-br2.webp" alt="Depoimento 2" /><img src="/prova-br3.webp" alt="Depoimento 3" /><img src="/prova-br4.webp" alt="Depoimento 4" /><img src="/prova-br1.webp" alt="" aria-hidden="true" /><img src="/prova-br2.webp" alt="" aria-hidden="true" /><img src="/prova-br3.webp" alt="" aria-hidden="true" /><img src="/prova-br4.webp" alt="" aria-hidden="true" /></div></div>
+    </div>
+  </section>
+
+  <!-- GARANTIA -->
+  <section class="guarantee">
+    <div class="wrap">
+      <div class="shield">
+        <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M32 4 8 13v17c0 14.5 10 26.5 24 30 14-3.500 24-15.500 24-30V13L32 4Z" fill="#d7263d"/><path d="M32 8.500 12 16v14c0 12 8.300 22.300 20 25.500C43.700 52.300 52 42 52 30V16L32 8.500Z" fill="#f04a5c"/><path d="m22 32 7 7 14-15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h2 class="h2 h2--dark">GARANTIA DE 7 DIAS</h2>
+      <p>Sua compra é protegida por uma garantia de 7 dias.</p>
+      <p>Se você adquirir o kit e não ficar satisfeita, poderá solicitar o reembolso dentro do prazo.</p>
+      <a class="btn btn--green" href="#oferta">✅ QUERO COMPRAR SEM RISCO</a>
+    </div>
+  </section>
+
+  <!-- CRIADORA -->
+  <section class="creator">
+    <div class="wrap">
+      <span class="eyebrow">CONHEÇA A CRIADORA</span>
+      <h2 class="h2 h2--dark">A pessoa por trás da diversão!</h2>
+      <div class="creator__grid">
+        <img class="creator__img" src="/criadora.webp" alt="Criadora do Kit Natal Animado" />
+      <div class="creator__txt">
+        <p>O Natal sempre foi uma oportunidade de criar momentos divertidos com as pessoas que a gente ama.</p>
+        <p>Mas convenhamos...</p>
+        <p>Nem todo mundo tem tempo, dinheiro ou criatividade para preparar algo diferente todos os anos.</p>
+        <p>E foi pensando nisso que nasceu a ideia de criar um kit onde qualquer pessoa pudesse transformar amigos, filhos e familiares em personagens engraçados de Natal.</p>
+        <p><b>Sem precisar entender de edição.</b></p>
+        <p><b>Sem criar personagens do zero.</b></p>
+        <p><b>E sem gastar uma fortuna com personalizações.</b></p>
+        <p>Uma coleção de modelos prontos para que qualquer pessoa possa colocar o rosto de quem quiser, imprimir e criar uma surpresa diferente!</p>
+        <p>Porque, no final, o mais especial não é ter a decoração mais cara...</p>
+        <p><b>É ver todo mundo rindo, se divertindo e criando memórias juntos!</b></p>
+      </div>
+      </div>
+      <a class="btn btn--green" href="#oferta">🎄 GARANTIR MEU KIT DE NATAL</a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="wrap">
+      <h2 class="h2 h2--dark">DÚVIDAS FREQUENTES</h2>
+      <div class="faq__list">
+        <details><summary>1. Recebo alguma coisa na minha casa?</summary><p>Não. O Kit Natal Animado é 100% digital: você recebe o acesso por e-mail logo após a confirmação do pagamento e não chega nada físico na sua casa.</p></details>
+        <details><summary>2. Preciso saber mexer no Canva?</summary><p>Não! Os modelos já vêm prontos. Basta abrir no Canva, adicionar a foto e ajustar o rosto. É simples e dá para fazer pelo celular ou computador.</p></details>
+        <details><summary>3. Posso colocar o rosto de qualquer pessoa?</summary><p>Sim! Você pode usar a foto de filhos, marido, amigos, familiares, alunos ou colegas de trabalho — de quem você quiser.</p></details>
+        <details><summary>4. Preciso pagar o Canva Pro?</summary><p>Não. Você consegue personalizar os modelos usando a versão gratuita do Canva.</p></details>
+        <details><summary>5. Posso imprimir as figurinhas?</summary><p>Sim! Depois de personalizar, é só baixar e imprimir em casa ou em uma gráfica.</p></details>
+        <details><summary>6. Posso utilizar mais de uma foto?</summary><p>Pode sim! Você pode criar quantas figurinhas quiser, com quantas fotos diferentes desejar.</p></details>
+        <details><summary>7. Serve para crianças e adultos?</summary><p>Serve! Os personagens são divertidos para todas as idades: crianças, jovens e adultos.</p></details>
+        <details><summary>8. Quando vou receber meu kit?</summary><p>O acesso é imediato: assim que o pagamento for aprovado, você recebe tudo no seu e-mail.</p></details>
+        <details><summary>9. E se eu não gostar?</summary><p>Sem problema. Você tem 7 dias de garantia: se não ficar satisfeita, é só solicitar o reembolso dentro do prazo.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="final">
+    <div class="wrap">
+      <h2 class="final__title">TRANSFORME SEU NATAL AGORA!</h2>
+      <p>Imagine a reação de <b>TODO MUNDO</b> ao se ver transformado em um personagem de Natal!</p>
+      <p>Seus filhos, marido, amigos, parentes e colegas de trabalho podem virar os personagens mais engraçados da festa!</p>
+      <p>São <b>+200 modelos editáveis</b> para você escolher, personalizar e imprimir, sem precisar criar nada do zero!</p>
+      <p>Comece a preparar uma surpresa diferente para este Natal.</p>
+      <a class="btn btn--white" href="#oferta">QUERO MEU KIT DE NATAL</a>
+      <small class="final__foot">Acesso imediato • Personalização no Canva • Garantia de 7 dias</small>
+    </div>
+  </section>
+
+  <div class="sticky-cta" id="stickyCta"><a class="btn btn--green" href="#oferta">🎄 QUERO MEU KIT DE NATAL</a></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
