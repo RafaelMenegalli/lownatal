@@ -23,7 +23,7 @@ const slides = [...track.children];
 slides.forEach((_, i) => {
   const b = document.createElement('button');
   b.type = 'button';
-  b.setAttribute('aria-label', 'Slide ' + (i + 1));
+  b.setAttribute('aria-label', (document.documentElement.lang === 'es' ? 'Diapositiva ' : 'Slide ') + (i + 1));
   b.addEventListener('click', () => go(i, true));
   dotsEl.appendChild(b);
 });
